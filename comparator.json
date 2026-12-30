@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ReturnWindow.gridSparsity",
+    "ReturnWindow.valueSparsity",
+    "ReturnWindow.translatedBound",
+    "ReturnWindow.logBound",
+    "ReturnWindow.windowBound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
