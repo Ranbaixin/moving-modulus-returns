@@ -56,7 +56,9 @@ sources:
   - Franklin T. Adams-Watters
   relationship: background
   note: >-
-    Sequence definition and related questions by Klaus Brockhaus at
+    Leroy Quet suggested the sequence. Franklin T. Adams-Watters contributed
+    the entry in 2004. Klaus Brockhaus posed the three conjectures in 2006.
+    See
     https://oeis.org/A096535/internal
 - title: Public working notes for OeisA96535.conjecture
   type: web discussion

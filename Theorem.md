@@ -264,7 +264,7 @@ with $N$ respectively the grid count and the count of a prescribed value. The co
 
 ## Related work and limits
 
-Franklin T. Adams-Watters introduced [A096535](https://oeis.org/A096535/internal) in 2004. The entry records three questions of Klaus Brockhaus. The first asks whether every nonnegative integer occurs infinitely often. The [formal conjecture](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/96535.lean#L64) has this same target.
+Leroy Quet suggested the sequence. Franklin T. Adams-Watters contributed the [OEIS entry A096535](https://oeis.org/A096535/internal) in 2004. Klaus Brockhaus posed the three conjectures in 2006. The first asks whether every nonnegative integer occurs infinitely often. The [formal conjecture](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/96535.lean#L64) has this same target.
 
 The [Left to Solve working notes](https://lefttosolve.com/p/OeisA96535.conjecture/agent.txt) include an argument by @Antamansid dated 7 December 2026 on bounded adjacent pairs. It bounds positions where both consecutive terms are small. Here a single visit suffices. No bound on its neighbour is assumed. The working notes also discuss nonperiodicity of the carry sequence. We make no priority claim for that conclusion, the period estimates, the denominator descent, or the grid estimates. The two Lean developments do not share imported project code.
 
